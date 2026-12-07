@@ -3,6 +3,7 @@ packages:
   - "site"
 
 overrides:
-  "@typescript-eslint/typescript-estree>minimatch": 11.0.8
+  "@typescript-eslint/typescript-estree>minimatch": 11.0.10
+  'ws@>=8.0.0 <8.23.0': 8.23.1
 
 savePrefix: ""
